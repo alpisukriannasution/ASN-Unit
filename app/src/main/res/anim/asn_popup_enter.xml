@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- ASN Unit · Copyright 2026 Alpi Sukrian Nasution, ASN Studio · Dibuat oleh Alpi Sukrian Nasution · Apache-2.0 -->
+<set xmlns:android="http://schemas.android.com/apk/res/android"
+    android:interpolator="@interpolator/asn_ease_decelerate">
+    <scale android:duration="200"
+        android:fromXScale="1" android:toXScale="1" android:fromYScale="0.9" android:toYScale="1"
+        android:pivotX="50%" android:pivotY="0%" />
+    <alpha android:duration="200" android:fromAlpha="0" android:toAlpha="1" />
+</set>
